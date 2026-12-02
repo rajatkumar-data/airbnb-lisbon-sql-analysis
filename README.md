@@ -43,3 +43,6 @@ pricing, neighbourhood, host performance aur occupancy ka analysis kiya.
 1. MySQL me database banao
 2. listings, calendar, reviews tables import karo
 3. queries.sql ko ek-ek karke run karo
+
+## Data Source
+Inside Airbnb - Lisbon Dataset
